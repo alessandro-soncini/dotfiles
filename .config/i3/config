@@ -81,6 +81,8 @@ bindcode $mod+40 exec "rofi -modi drun,run -show drun"
 
 bindsym $mod+Print exec --no-startup-id flameshot gui
 
+bindsym $mod+p exec --no-startup-id polybar-msg cmd toggle
+
 # change focus
 bindsym $mod+h focus left
 bindsym $mod+j focus down
